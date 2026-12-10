@@ -137,7 +137,7 @@ Raspberry Pi · Arduino · GPIO · MQTT · Sensors
 # 🧪 Currently
 
 * 🤖 Building and experimenting with AI systems
-* 🐦 Working on WeaverBird IDE
+* 🐦 Working on WebOS
 * 🧠 Exploring better agent/memory architectures
 * 🛠️ Building full-stack products
 * 🤖 Working with robotics and physical computing
@@ -179,7 +179,7 @@ Make it unnecessarily ambitious
 Repeat
 ```
 
-I use **ChatGPT** and **GitHub Copilot** heavily during development for research, debugging, architecture exploration, code review, and implementation.
+I use **ChatGPT**, **GitHub Copilot**, **Opencode**, **Antigravity** heavily during development for research, debugging, architecture exploration, code review, and implementation (all in the CLI of course because GUIs are inferior 🌚).
 
 But the goal is always to understand what I'm building, not just paste whatever an AI generated and pray to the dependency gods.
 
